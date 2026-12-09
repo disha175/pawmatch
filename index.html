@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PawMatch — база знаний и подбор пород</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="dist/styles.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <img src="images/logo.png" alt="PawMatch" class="logo__img" />
+      <div class="logo__text">
+        <span class="logo__title">PawMatch</span>
+        <span class="logo__subtitle">база знаний и подбор пород</span>
+      </div>
+    </a>
+
+    <nav class="main-nav">
+      <ul class="main-nav__list">
+        <li><a href="catalog.html" class="nav-link">Каталог</a></li>
+        <li><a href="matching.html" class="nav-link">Подбор породы</a></li>
+        <li><a href="knowledge.html" class="nav-link">База знаний</a></li>
+        <li><a href="favorites.html" class="nav-link">Избранное</a></li>
+      </ul>
+    </nav>
+
+    <button class="burger" aria-label="Открыть меню" aria-expanded="false">
+      <span class="burger__line"></span>
+    </button>
+
+    <a href="#" class="profile-link" aria-label="Профиль пользователя">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-4.42 0-8 2.68-8 6v2h16v-2c0-3.32-3.58-6-8-6z"/>
+      </svg>
+    </a>
+  </div>
+</header>
+
+<main class="main">
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero__content">
+        <h1 class="hero__title">Подберите идеального питомца</h1>
+        <p class="hero__desc">База знаний о породах и умный подбор, чтобы вы нашли своего идеального друга</p>
+        <div class="hero__actions">
+          <a href="#" class="btn btn--primary">
+            <img src="images/lapa_knopka.svg" alt="" aria-hidden="true" class="btn-icon" /> Подобрать породу
+          </a>
+          <a href="#" class="btn btn--outline">
+            <img src="images/kniga_knopka.svg" alt="" aria-hidden="true" class="btn-icon" /> Смотреть каталог
+          </a>
+        </div>
+      </div>
+      <div class="hero__image-wrapper">
+        <img src="images/kot_sobaka.png" alt="Золотистый ретривер и кот" class="hero__image" />
+      </div>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="features-inner">
+      <article class="feature-card">
+        <div class="feature-card__icon">
+          <img src="images/umni_podbor.png" alt="" class="feature-card__img" />
+        </div>
+        <div class="feature-card__body">
+          <h3 class="feature-card__title">Умный подбор</h3>
+          <p class="feature-card__text">Ответьте на несколько вопросов, и мы подберем породы, которые идеально подойдут именно вам.</p>
+        </div>
+      </article>
+
+      <article class="feature-card">
+        <div class="feature-card__icon">
+          <img src="images/icon_book.png" alt="" class="feature-card__img" />
+        </div>
+        <div class="feature-card__body">
+          <h3 class="feature-card__title">База знаний</h3>
+          <p class="feature-card__text">Подробные статьи и характеристики о более чем 200 породах собак и кошек: уход, характер, особенности и многое другое.</p>
+        </div>
+      </article>
+
+      <article class="feature-card">
+        <div class="feature-card__icon">
+          <img src="images/icon_scale.png" alt="" class="feature-card__img" />
+        </div>
+        <div class="feature-card__body">
+          <h3 class="feature-card__title">Сравнение пород</h3>
+          <p class="feature-card__text">Сравнивайте породы по ключевым характеристикам и находите лучшего питомца для вашего образа жизни.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Секция Popular с сеткой Bootstrap -->
+<section class="popular">
+  <div class="container">
+    <h2 class="section-title">Популярные породы</h2>
+    <p class="section-subtitle">Самые любимые собаки и кошки наших пользователей</p>
+
+    <div class="row g-4">
+      <!-- Карточка 1: Доберман -->
+      <div class="col-12 col-md-6 col-lg-3">
+        <article class="breed-card">
+          <div class="breed-card__image-wrapper">
+            <img src="images/doberman.png" alt="Доберман" class="breed-card__image" />
+          </div>
+          <h3 class="breed-card__caption">Доберман</h3>
+          <button class="btn btn--primary" data-bs-toggle="modal" data-bs-target="#breedModalDoberman">
+            Подробнее
+          </button>
+        </article>
+      </div>
+
+      <!-- Карточка 2: Персидская -->
+      <div class="col-12 col-md-6 col-lg-3">
+        <article class="breed-card">
+          <div class="breed-card__image-wrapper">
+            <img src="images/persidskaya.png" alt="Персидская кошка" class="breed-card__image" />
+          </div>
+          <h3 class="breed-card__caption">Персидская</h3>
+          <button class="btn btn--primary" data-bs-toggle="modal" data-bs-target="#breedModalPersian">
+            Подробнее
+          </button>
+        </article>
+      </div>
+
+      <!-- Карточка 3: Манчкин -->
+      <div class="col-12 col-md-6 col-lg-3">
+        <article class="breed-card">
+          <div class="breed-card__image-wrapper">
+            <img src="images/manchkin.png" alt="Манчкин" class="breed-card__image" />
+          </div>
+          <h3 class="breed-card__caption">Манчкин</h3>
+          <button class="btn btn--primary" data-bs-toggle="modal" data-bs-target="#breedModalManchkin">
+            Подробнее
+          </button>
+        </article>
+      </div>
+
+      <!-- Карточка 4: Шпиц -->
+      <div class="col-12 col-md-6 col-lg-3">
+        <article class="breed-card">
+          <div class="breed-card__image-wrapper">
+            <img src="images/schpiz.png" alt="Шпиц" class="breed-card__image" />
+          </div>
+          <h3 class="breed-card__caption">Шпиц</h3>
+          <button class="btn btn--primary" data-bs-toggle="modal" data-bs-target="#breedModalSchpiz">
+            Подробнее
+          </button>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="PawMatch" class="logo__img" />
+        <span class="logo__text">
+          <span class="logo__title">PawMatch</span>
+          <span class="logo__subtitle">база знаний и подбор пород</span>
+        </span>
+      </a>
+
+      <nav class="footer-nav">
+        <ul class="footer-nav__list">
+          <li><a href="#" class="nav-link">Каталог</a></li>
+          <li><a href="#" class="nav-link">Подбор породы</a></li>
+          <li><a href="#" class="nav-link">База знаний</a></li>
+          <li><a href="#" class="nav-link">Избранное</a></li>
+        </ul>
+      </nav>
+
+      <div class="socials">
+        <a href="#" class="social-link" aria-label="ВКонтакте">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M13.16 17.86c-5.61 0-8.81-3.85-8.95-10.3h2.81c.09 4.71 2.17 6.71 3.81 7.12V7.56h2.65v4.07c1.62-.17 3.33-2.02 3.91-4.07h2.65c-.21 2.53-1.44 4.38-2.89 5.45 1.45.91 2.9 2.57 3.44 5.16h-2.92c-.41-1.94-1.62-3.35-3.26-3.83v3.83h-.25z"/></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Telegram">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.4 18.9 19c-.2 1-.8 1.3-1.7.8l-4.6-3.4-2.2 2.1c-.2.3-.5.4-.9.4l.3-4.6L18.4 6c.4-.3-.1-.5-.6-.2L7.3 12.4 2.8 11c-1-.3-1-1 .2-1.5l17.4-6.7c.8-.3 1.6.2 1.5 1.6z"/></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Instagram">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2-.1-1.3-.1-1.7-.1-4.9s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4 1.3-.1 1.6.1 4.8.1zm0 1.8c-3.1 0-3.5 0-4.8.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.2.8-.4.4-.6.7-.8 1.2-.2.4-.3 1-.4 2.1-.1 1.3-.1 1.6-.1 4.8s0 3.5.1 4.8c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.2.4.4.7.6 1.2.8.4.2 1 .3 2.1.4 1.3.1 1.6.1 4.8.1s3.5 0 4.8-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.2-.8.4-.4.6-.7.8-1.2.2-.4.3-1 .4-2.1.1-1.3.1-1.6.1-4.8s0-3.5-.1-4.8c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.2-.4-.4-.7-.6-1.2-.8-.4-.2-1-.3-2.1-.4-1.3-.1-1.6-.1-4.8-.1zm0 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 8.2a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4zm5.2-9.6a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<!-- Модалка для Добермана -->
+<div class="modal fade" id="breedModalLabrador" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Доберман</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+      </div>
+      <div class="modal-body">
+        <img src="images/doberman.png" alt="Доберман" class="modal__photo" />
+        <p><strong>Характер:</strong> Дружелюбный, энергичный, отлично ладит с детьми.</p>
+        <p><strong>Уход:</strong> Требует регулярных прогулок (минимум 2 часа в день). </p>
+        <p><strong>Особенности:</strong> Склонен к набору веса, важно следить за питанием. Любит воду и апортировку.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Модалка для Персидской кошки -->
+<div class="modal fade" id="breedModalPersian" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Персидская кошка</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+      </div>
+      <div class="modal-body">
+        <img src="images/persidskaya.png" alt="Персидская кошка" class="modal_photo w-100 rounded" />
+        <p><strong>Характер:</strong> Спокойная, ласковая, уравновешенная. Персы не склонны к гиперактивности, любят размеренный быт и внимание хозяина. Хорошо уживаются с детьми и другими кошками, но не требуют постоянного контакта — им достаточно быть рядом.</p>
+        <p><strong>Уход:</strong> Главная особенность породы — длинная густая шерсть, которая требует ежедневного вычёсывания, чтобы избежать колтунов. Также важно следить за глазами (у персов часто бывает слезотечение) и регулярно чистить уши. Купание — по мере необходимости, с использованием специальных шампуней для длинношёрстных кошек.</p>
+        <p><strong>Особенности:</strong> Из‑за строения морды (брахицефальный тип) у персов могут быть проблемы с дыханием и повышенная чувствительность к жаре. Им комфортнее в прохладном помещении без сквозняков. При правильном уходе персидская кошка — идеальный компаньон для спокойной домашней жизни.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Модалка для Манчкина -->
+<div class="modal fade" id="breedModalManchkin" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Манчкин</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+      </div>
+      <div class="modal-body">
+        <img src="images/manchkin.png" alt="Манчкин" class="modal_photo w-100 rounded" />
+        <p><strong>Характер:</strong> Общительный, игривый и очень любопытный. Манчкины остаются «котёнками» по темпераменту на всю жизнь: охотно играют, легко идут на руки и хорошо уживаются с детьми и другими питомцами. Короткие лапы не мешают им быть удивительно подвижными — они быстро бегают и с удовольствием исследуют квартиру.</p>
+        <p><strong>Уход:</strong> Шерсть у манчкин может быть короткой или полудлинной, в обоих случаях достаточно вычёсывать её 1–2 раза в неделю. Главный пункт ухода — контроль веса: из‑за короткого позвоночника лишние килограммы создают нагрузку на спину, поэтому важно сбалансированное питание и порции по норме.</p>
+        <p><strong>Особенности:</strong> Манчкин — порода с короткими лапами (это естественная генетическая мутация, не влияющая на здоровье при правильном разведении). Из‑за роста они не прыгают высоко на шкафы и полки, поэтому продумай для них доступные «этажи»: домики, лесенки, лежанки на нижних уровнях. Живут в среднем 12–15 лет.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Модалка для Шпица -->
+<div class="modal fade" id="breedModalSchpiz" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Шпиц</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+      </div>
+      <div class="modal-body">
+        <img src="images/schpiz.png" alt="Шпиц" class="modal_photo w-100 rounded" />
+        <p><strong>Характер:</strong> Энергичный, звонкий и очень преданный. Шпицы обожают внимание, легко подружатся с детьми и другими питомцами, но не переносят долгого одиночества. Несмотря на миниатюрный размер, часто «забывают», что они маленькие, — темперамент у них как у большой собаки.</p>
+        <p><strong>Уход:</strong> Пышная двойная шерсть с густым подшерстком — вычёсывать 2–3 раза в неделю, а в период линьки (осень и весна) — ежедневно. Стричь коротко не рекомендуется: подшерсток может не восстановиться. Регулярно осматривать зубы — у мелких пород бывает склонность к зубному камню.</p>
+        <p><strong>Особенности:</strong> Склонны к громкому лаю — воспитание и команда «тихо» с раннего возраста обязательны. Не переносят жару: летом ограничивайте прогулки в часы пик. Весят 1,5–3,2 кг в зависимости от разновидности (немецкий, померанский). При правильном уходе живут 14–16 лет.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
+

@@ -73,7 +73,7 @@ ul {
 
 .main-nav__list {
   display: flex;
-  gap: 24px;
+  gap: 32px;
 }
 
 .nav-link {
